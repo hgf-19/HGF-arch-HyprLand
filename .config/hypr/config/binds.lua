@@ -33,6 +33,7 @@ hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd(noctCall .. "theme-mode-toggl
 hl.bind(mainMod .. " + F1", hl.dsp.exec_cmd(noctCall .. "panel-toggle kenn/keybind-cheatsheet:cheatsheet"),{description = "CheatSheet"})
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.exec_cmd(noctCall .. "panel-toggle linux-fertxo/hyprland-visual-editor:hve-panel"),{desc="HyprLand Visual Editor"})
 hl.bind(mainMod .. " + Slash", hl.dsp.exec_cmd(noctCall .. "panel-toggle wallpaper"))
+hl.bind(mainMod .. "+Shift+N", hl.dsp.exec_cmd(noctCall .. "panel-toggle noctalia/notes:panel"))
 
 -- 3. Winboat - Windows Applications
 -- Word, Excel, PowerPoint

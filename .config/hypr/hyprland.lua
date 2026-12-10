@@ -45,6 +45,11 @@ end)
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
 
+
+-- Added by Hyprland Settings (Noctalia plugin): loads the file its panel writes.
+-- Move it up if a later block here must win over the panel.
+require("hyprland-settings")
+
 -- >>> HYPRLAND VISUAL EDITOR (HVE) <<<
 pcall(function() dofile(os.getenv("HOME") .. "/.cache/noctalia/HVE/overlay.lua") end)
 -- <<< HYPRLAND VISUAL EDITOR (HVE) <<<

@@ -14,13 +14,13 @@ hl.bind(mainMod .. " + X",          hl.dsp.exec_cmd(EDITOR), {desc="Text Editor"
 hl.bind(mainMod .. " + C",          hl.dsp.exec_cmd(CALCULATOR),{desc="Calculator"})
 hl.bind(mainMod .. " + W",          hl.dsp.exec_cmd(BROWSER),{desc="Brave Browser"})
 hl.bind(mainMod .. " + G",     hl.dsp.exec_cmd(PHOTO),{desc = "PhotoCraft"})
-hl.bind(mainMod .. " + I",     hl.dsp.exec_cmd(VECTOR),{desc="VectorCraft"})
 hl.bind("CONTROL + SHIFT + Escape", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"),{desc="Btop"})
 hl.bind(mainMod .. " + ALT + T",     hl.dsp.exec_cmd(launchPrefix .. "Telegram"),{desc="Telegram"})
 
 -- 2. Noctalia
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("hyprctl reload"),{desc="Hyprland Reload"})
-hl.bind(mainMod .. " + SHIFT + Return", hl.dsp.exec_cmd(noctCall .. "settings-toggle"),{desc="Noctalia Settings"})
+hl.bind(mainMod .. " + Grave", hl.dsp.exec_cmd(noctCall .. "settings-toggle"),{desc="Noctalia Settings"})
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(noctCall .. "panel-toggle omerfuyar/overview:panel"),{Overview})
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(noctCall .. "panel-toggle control-center"),{desc="Control Center"})
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher"),{desc="Applications Launcher"})
 hl.bind(mainMod .. " + period", hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher /emo"),{desc="Show Emoji"})

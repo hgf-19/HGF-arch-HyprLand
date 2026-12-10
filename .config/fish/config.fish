@@ -13,8 +13,15 @@ alias KDE="dbus-run-session startplasma-wayland >/dev/null 2>&1"
 
 alias upgrade="sudo pacman -Syu"
 alias install="sudo pacman -S"
-
 alias remove 'sudo pacman -Rns'
+
+#cleanup yay
+alias duyay="du -sh ~/.cache/yay /var/cache/pacman/pkg/"
+
+
+#cleanup pacman
+alias dupac="du -sh /var/cache/pacman/pkg/"
+
 alias ff='fastfetch'
 
 

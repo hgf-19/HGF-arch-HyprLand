@@ -1,0 +1,13 @@
+[plugin_store]
+recommendation_secret = "CV4x6vqqsrKsQ6GXQ4eByED_ROl2DHB-DcfW8li7JME"
+recommended_plugin_keys = [ "community:ishan0121/wallpaper-deck" ]
+
+[security_migrations]
+calendar_credentials_v1 = true
+
+[theme_templates]
+applied_builtin_ids = "alacritty btop foot gtk3 gtk4 hyprland kcolorscheme kitty luciole qt"
+applied_community_ids = "brave brave-origin fastfetch konsole papirus-icons pywalfox telegram whitesur-icons"
+
+[wallpaper_panel]
+flatten = true

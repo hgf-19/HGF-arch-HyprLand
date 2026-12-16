@@ -80,17 +80,27 @@ hl.window_rule({ match = { class = "^(mpv|org.kde.haruna|.*plex.*|org\\.kde\\.gw
 
 -- Float Utility Windows --Masukkan hypctl clients (class=aplikasi apa ) di sini
 local floatApps = {
-    { class = "^(kvantummanager|qt[56]ct|nwg-look|org.gnome.Loupe|org.xfce.ristretto|com.gabm.satty|zoom|Zoom|lximage-qt)$" },
+    { class = "^(kvantummanager|qt[56]ct|nwg-look|org.gnome.Loupe|org.xfce.ristretto|com.gabm.satty|zoom|Zoom|lximage-qt|org.localsend.localsend_app)$" },
     { class = "^(org.pulseaudio.pavucontrol|blueman-manager|nm-applet|nm-connection-editor)$" },
     { title = "^(Winetricks.*|Protontricks.*)$" },
 }
 for _, m in ipairs(floatApps) do hl.window_rule({ match = m, float = true }) end
 
+-- FLoating with exact window size
+hl.window_rule({
+    name = "LocalSend",
+    match = { class = "^(org.localsend.localsend_app)$" },
+    float = true,
+    size = { 900, 700 },
+    center = true,
+})
+
 -- Float Common Modals
 local modalMatches = {
-    { title = "^(Open|Authentication Required|Add Folder to Workspace|Choose Files|Save As|Confirm to replace files|File Operation Progress|Sign in - Google Accounts - Brave Origin)$" },
+    { title = "^(Open|Authentication Required|Add Folder to Workspace|Choose Files|Save As|Confirm to replace files|File Operation Progress|Sign in - Google Accounts - Brave Origin" },
     { initial_title = "^(Open File)$" },
     { title = "Sign in - Google Accounts - Brave Origin" },
+    { title = "Sign in - Google Accounts — Mozilla Firefox"},
     { class = "^([Xx]dg-desktop-portal-gtk)$" },
     { title = "^(File Upload|Choose wallpaper|Library)(.*)$" },
     { class = "^(.*dialog.*)$" },
@@ -122,18 +132,21 @@ hl.window_rule({
 
 -- set apps in certain workspace
 -- Workspace 1 : brave, firefox
-hl.window_rule({
-    name = "browsers-ws1",
-    match = { class = "^(brave-origin|firefox|floorp)$" },
-    workspace = 1,
-})
+--hl.window_rule({
+--    name = "browsers-ws1",
+--    match = { class = "^(brave-origin|firefox|floorp)$" },
+--    workspace = 1,
+--})
 
 -- workspace 6
 hl.window_rule({
     name = "design-apps-ws6",
-    match = { class = "^(gimp|org.inkscape.Inkscape|org.kde.gcompris)$" },
+    match = { class = "^(gimp|org.inkscape.Inkscape|org.kde.gcompris|ai.storyteller.photocraft|ai.storyteller.vectorcraft)$" },
     workspace = 6,
 })
+
+
+
 -- workspace special
 --hl.window_rule({
 --    name = "spotify-to-music-ws",
@@ -142,6 +155,24 @@ hl.window_rule({
 --})
 --
 
+
+--hl.window_rule({
+--    name = "google-auth-popup",
+--    match = {class = "^(firefox)$"},
+--    match = {title = "^(Sign in - Google Accounts — Mozilla Firefox)$"},
+--    float = true,
+--    center = true,
+--})
+
+hl.window_rule({
+    name = "google-auth-popup",
+    match = {
+        class = "^(firefox)$",
+        title = "^Sign in - Google Accounts [—–-] Mozilla Firefox$",
+    },
+    float = true,
+    center = true,
+})
 hl.layer_rule({
   name = "noctalia-blur",
   match = {
@@ -150,4 +181,13 @@ hl.layer_rule({
   ignore_alpha = 0.8,
   blur = true,
   blur_popups = true,
+})
+
+hl.layer_rule({
+  name = "fuzzel-blur",
+  match = {
+    namespace = "^launcher$",
+  },
+  blur = true,
+  ignore_alpha = 0.1,
 })

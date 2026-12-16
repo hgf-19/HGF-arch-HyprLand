@@ -65,6 +65,7 @@ order = [ "bottom", "default", "right", "left", "top" ]
 connection_notifications = true
 
 [desktop_widgets]
+enabled = false
 schema_version = 2
 widget_order = [ "desktop-widget-0000000000000003" ]
 
@@ -139,6 +140,14 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 
 [plugin_settings."ishan0121/wallpaper-deck"]
 wallhaven_download_dir = "/home/hans/Pictures/Wallpapers/WallHaven"
+
+[plugin_settings."nirikshak01/flexa"]
+barMaxWidth = 219
+musicDirectory = "/home/hans/Music"
+player_placement = "attached"
+showBarArtwork = true
+showBarControls = true
+showBarTitle = true
 
 [plugin_settings."vasqs/habitica"]
 habitica_api_token = "c1f03255-13f9-483d-957d-058237a8702f"
@@ -380,20 +389,31 @@ builtin = "Gruvbox"
 community_palette = "Nord Aurora"
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "faithful"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "foot", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "luciole", "qt" ]
-    community_ids = [ "brave", "brave-origin", "pywalfox", "telegram", "fastfetch", "papirus-icons", "whitesur-icons", "konsole" ]
+    community_ids = [
+        "brave",
+        "brave-origin",
+        "pywalfox",
+        "telegram",
+        "fuzzel",
+        "walker",
+        "fastfetch",
+        "papirus-icons",
+        "whitesur-icons",
+        "konsole"
+    ]
 
 [wallpaper.default]
-path = "/home/hans/Pictures/Wallpapers/Dark/wallhaven_p2gp33.jpg"
+path = "/home/hans/Pictures/Wallpapers/Dark/default.jpg"
 
 [wallpaper.last]
-path = "/home/hans/Pictures/Wallpapers/Dark/wallhaven_p2gp33.jpg"
+path = "/home/hans/Pictures/Wallpapers/Dark/default.jpg"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/hans/Pictures/Wallpapers/Dark/wallhaven_p2gp33.jpg"
+path = "/home/hans/Pictures/Wallpapers/Dark/default.jpg"
 
 [[wallpaper.favorite]]
 community_palette = "Everforest"

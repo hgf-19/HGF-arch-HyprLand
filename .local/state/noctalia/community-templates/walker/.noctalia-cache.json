@@ -1,6 +1,9 @@
 {
   "files": {
-    "template.toml": "f6c0794815592d1fa3effeb022f9cc86"
+    "README.md": "107ac76246508ea01a0bec804cc01f4d",
+    "apply.sh": "def07386a9ebc2308a2eaccfe2884c78",
+    "template.toml": "f6c0794815592d1fa3effeb022f9cc86",
+    "walker.css": "012194a2feeace29de4546dfcafea4bb"
   },
   "version": 1
 }

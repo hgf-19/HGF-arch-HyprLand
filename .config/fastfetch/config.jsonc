@@ -4,8 +4,8 @@
     "type": "data",
     "source": "▓█▓ ▓█▓  ▓███▓  ▓████▓\n▓█▓ ▓█▓ ▓█▓ ░░  ▓█▓░░░\n▓█████▓ ▓█▓ ▓█▓ ▓███▓ \n▓█▓ ▓█▓ ▓█▓ ░█▓ ▓█▓   \n▓█▓ ▓█▓  ▓███▓  ▓█▓   \n",
     "color": {
-      "1": "#63e4c2",
-      "2": "#5cbbd6"
+      "1": "#d76377",
+      "2": "#c79763"
     },
     "padding": {
       "top": 1,
@@ -15,15 +15,15 @@
   "display": {
     "separator": " │ ",
     "color": {
-      "title": "#5cbbd6",
+      "title": "#c7976b",
       "separator": "bright_black",
-      "keys": "#67e4c2"
+      "keys": "#d77577"
     },
     "percent": {
       "color": {
-        "green": "#6682cc",
-        "yellow": "#93ecd4",
-        "red": "#fd4663"
+        "green": "#c2c070",
+        "yellow": "#dea1a2",
+        "red": "#bd4534"
       }
     }
   },

@@ -8,11 +8,12 @@ local launchPrefix = "uwsm app -- " -- if you are not using UWSM, make this empt
 ------------------
 
 -- 1. Applications
-hl.bind(mainMod .. " + Return",     hl.dsp.exec_cmd(TERMINAL),{description="Terminal"})
-hl.bind(mainMod .. " + E",          hl.dsp.exec_cmd(FILES),{desc="File Manager"})
-hl.bind(mainMod .. " + X",          hl.dsp.exec_cmd(EDITOR), {desc="Text Editor"})
-hl.bind(mainMod .. " + C",          hl.dsp.exec_cmd(CALCULATOR),{desc="Calculator"})
-hl.bind(mainMod .. " + W",          hl.dsp.exec_cmd(BROWSER),{desc="Brave Browser"})
+hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(TERMINAL),{description="Terminal"})
+hl.bind(mainMod .. " + E",	hl.dsp.exec_cmd(FILES),{desc="File Manager"})
+hl.bind(mainMod .. " + X",	hl.dsp.exec_cmd(EDITOR), {desc="Text Editor"})
+hl.bind(mainMod .. " + C",	hl.dsp.exec_cmd(CALCULATOR),{desc="Calculator"})
+hl.bind(mainMod .. " + W",	hl.dsp.exec_cmd(BROWSER),{desc="Brave Browser"})
+hl.bind(mainMod .. " + F",	hl.dsp.exec_cmd(launchPrefix .."firefox"),{desc="Firefox"})
 hl.bind(mainMod .. " + G",     hl.dsp.exec_cmd(PHOTO),{desc = "PhotoCraft"})
 hl.bind("CONTROL + SHIFT + Escape", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"),{desc="Btop"})
 hl.bind(mainMod .. " + ALT + T",     hl.dsp.exec_cmd(launchPrefix .. "Telegram"),{desc="Telegram"})
@@ -23,6 +24,7 @@ hl.bind(mainMod .. " + Grave", hl.dsp.exec_cmd(noctCall .. "settings-toggle"),{d
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(noctCall .. "panel-toggle omerfuyar/overview:panel"),{Overview})
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(noctCall .. "panel-toggle control-center"),{desc="Control Center"})
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher"),{desc="Applications Launcher"})
+hl.bind(mainMod .. " + Shift + D", hl.dsp.exec_cmd(launchPrefix .. "fuzzel"),{desc="Search Applications"})
 hl.bind(mainMod .. " + period", hl.dsp.exec_cmd(noctCall .. "panel-toggle launcher /emo"),{desc="Show Emoji"})
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(noctCall .. "wallpaper-next"),{desc="Random Wallpaper"})
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(noctCall .. "session lock"),{desc="Lock Screen"})
@@ -46,7 +48,7 @@ hl.bind(mainMod .. " + Escape",      hl.dsp.exec_cmd("tux-manager"))
 hl.bind(mainMod .. " + Q",           hl.dsp.window.close(),{desc="Close Window"})
 --hl.bind(mainMod, "Q", function() hl.dsp.window.close() end,{desc="Close Window"})
 hl.bind(mainMod .. " + SHIFT + Space", hl.dsp.window.float({ action = "toggle" }),{desc="Floating toggle"})
-hl.bind(mainMod .. " + F",           hl.dsp.window.fullscreen(),{desc="Fullscreen"})
+hl.bind(mainMod .. " + SHIFT + F",           hl.dsp.window.fullscreen(),{desc="Fullscreen"})
 hl.bind(mainMod .. " + J",           hl.dsp.layout("togglesplit"),{desc="Split Toggle"})
 
 -- Change focus
